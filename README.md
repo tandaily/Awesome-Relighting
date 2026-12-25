@@ -162,6 +162,44 @@ Hope you can help with the following:
 
 
 
+[2025.10] [SIGGRAPH Asia 2025] 3DPR: Single Image 3D Portrait Relight using Generative Priors [paper](https://arxiv.org/pdf/2510.15846) [project](https://vcai.mpi-inf.mpg.de/projects/3dpr/) [dataset](https://gvv-assets.mpi-inf.mpg.de/FaceOLAT/) [code](https://github.com/prraoo/3dpr) ![GitHub Repo stars](https://img.shields.io/github/stars/prraoo/3dpr)  
+
+[2025.12] [CVPR2026] POLAR: A Portrait OLAT Dataset and Generative Framework for Illumination-Aware Face Modeling [paper](https://arxiv.org/pdf/2512.13192) [project](https://rex0191.github.io/POLAR/) [code](https://github.com/Rex0191/POLARNet) ![GitHub Repo stars](https://img.shields.io/github/stars/Rex0191/POLARNet)  
+
+[2026.01] [CVPR2026] LuxRemix: Lighting Decomposition and Remixing for Indoor Scenes [paper](https://arxiv.org/pdf/2601.15283) [project](https://luxremix.github.io/) [dataset code](https://github.com/facebookresearch/luxremix-dataset) ![GitHub Repo stars](https://img.shields.io/github/stars/facebookresearch/luxremix-dataset)  
+
+[2026.01] [ICLR2026] PI-Light: Physics-Inspired Diffusion for Full-Image Relighting [paper](https://arxiv.org/pdf/2601.22135)  
+
+[2026.02] [ICML2026] Light Up Your Face: A Physically Consistent Dataset and Diffusion Model for Face Fill-Light Enhancement [paper](https://arxiv.org/pdf/2602.04300) [project](https://www.juegong.cn/Light-Up-Your-Face/) [code](https://github.com/gobunu/Light-Up-Your-Face) ![GitHub Repo stars](https://img.shields.io/github/stars/gobunu/Light-Up-Your-Face)  
+
+[2026.02] [ICLR2026] Joint Shadow Generation and Relighting via Light-Geometry Interaction Maps [paper](https://arxiv.org/pdf/2602.21820)  
+
+[2026.03] [CVPR2026] Learning Latent Proxies for Controllable Single-Image Relighting [paper](https://arxiv.org/pdf/2603.15555)  
+
+[2026.03] [CVPR2026] LightMover: Generative Light Movement with Color and Intensity Controls [paper](https://arxiv.org/pdf/2603.27209) [project](https://gengzezhou.github.io/LightMover/) [evaluation code](https://github.com/GengzeZhou/LightMover_eval) ![GitHub Repo stars](https://img.shields.io/github/stars/GengzeZhou/LightMover_eval)  
+
+[2026.04] [ICLR2026] CroCoDiLight: Repurposing Cross-View Completion Encoders for Relighting [paper](https://openreview.net/pdf?id=GKvb3HCyNk) [project](https://alistairfoggin.com/projects/crocodilight/) [code](https://github.com/alistairfoggin/CroCoDiLight) ![GitHub Repo stars](https://img.shields.io/github/stars/alistairfoggin/CroCoDiLight)  
+
+[2026.04] [CVPR2026] TokenLight: Precise Lighting Control in Images using Attribute Tokens [paper](https://arxiv.org/pdf/2604.15310) [project](https://vrroom.github.io/tokenlight/)  
+
+[2026.04] [CVPR2026] GeoRelight: Learning Joint Geometrical Relighting and Reconstruction with Flexible Multi-Modal Diffusion Transformers [paper](https://arxiv.org/pdf/2604.20715) [project](https://yuxuan-xue.com/georelight/)  
+
+[2026.04] FusionRelight: Relighting Portraits in Real Time via Hybrid Domain Knowledge Fusion [paper](https://arxiv.org/pdf/2604.23094) [project](https://research.nvidia.com/publication/2026-08_fusionrelight-relighting-portraits-real-time-hybrid-domain-knowledge-fusion)  
+
+[2026.04] AD-Relight: Training-Free Banner Relighting via Illumination Translation with Diffusion Priors [paper](https://arxiv.org/pdf/2604.24407)  
+
+[2026.05] PIXLRelight: Controllable Relighting via Intrinsic Conditioning [paper](https://arxiv.org/pdf/2605.18735) [project](https://mlfarinha.github.io/pixl-relight/) [code](https://github.com/mlfarinha/pixlrelight) ![GitHub Repo stars](https://img.shields.io/github/stars/mlfarinha/pixlrelight)  
+
+[2026.07] [ACM MM2026] FreeLit: Paired-Free Indoor Relighting via Physics-Guided Diffusion [paper](https://arxiv.org/pdf/2607.13656) [code](https://github.com/nycu-acm/Freelit) ![GitHub Repo stars](https://img.shields.io/github/stars/nycu-acm/Freelit)  
+
+[2026.07] [ECCV2026] Consistent Feature Transport for Image Relighting [paper](https://arxiv.org/pdf/2607.17833) [code](https://github.com/Dixin-Lab/CFT) ![GitHub Repo stars](https://img.shields.io/github/stars/Dixin-Lab/CFT)  
+
+[2026.08] Dior: Drawing the Light of Image via Material-Decoupled Illumination Representation [paper](https://arxiv.org/pdf/2608.29925)  
+
+[2026.11] Per-Light Reshading Learned from Single Images [paper](https://arxiv.org/pdf/2611.39225)  
+
+[2026.12] HoliLight: Holistic Lighting Understanding, Estimation, and Editing [paper](https://arxiv.org/pdf/2612.02776) [project](https://lvsn.github.io/HoliLight/)  
+
 ### Video
 [2021.04] [ICCV2021] Neural Video Portrait Relighting in Real-time via Consistency Modeling [paper](https://arxiv.org/pdf/2104.00484) [project](https://zhanglongwen.com/projects/nvpr/) [code](https://github.com/ZoneLikeWonderland/Neural-Video-Portrait-Relighting-in-Real-time-via-Consistency-Modeling) ![GitHub Repo stars](https://img.shields.io/github/stars/ZoneLikeWonderland/Neural-Video-Portrait-Relighting-in-Real-time-via-Consistency-Modeling)       
 
@@ -193,9 +231,51 @@ Hope you can help with the following:
 
 [2025.08] Lumen: Consistent Video Relighting and Harmonious Background Replacement with Video Generative Models [paper](https://arxiv.org/pdf/2508.12945)
 
+[2025.09] ReLumix: Extending Image Relighting to Video via Video Diffusion Models [paper](https://arxiv.org/pdf/2509.23769) [project](https://lez-s.github.io/Relumix_project/) [code](https://github.com/lez-s/relumix) ![GitHub Repo stars](https://img.shields.io/github/stars/lez-s/relumix)  
+
+[2025.10] Yesnt: Are Diffusion Relighting Models Ready for Capture Stage Compositing? A Hybrid Alternative to Bridge the Gap [paper](https://arxiv.org/pdf/2510.23494) [project](https://ejuet.github.io/yesnt/)  
+
 [2025.11] [NeurIPS2025] UniLumos: Fast and Unified Image and Video Relighting with Physics-Plausible Feedback [paper](https://arxiv.org/pdf/2511.01678) [code](https://github.com/alibaba-damo-academy/Lumos-Custom) ![GitHub Repo stars](https://img.shields.io/github/stars/alibaba-damo-academy/Lumos-Custom)      
 
 
+
+[2025.11] RelightMaster: Precise Video Relighting with Multi-plane Light Images [paper](https://arxiv.org/pdf/2511.06271) [project](https://wkbian.github.io/Projects/RelightMaster/)  
+
+[2025.11] [CVPR2026] FlowPortal: Residual-Corrected Flow for Training-Free Video Relighting and Background Replacement [paper](https://arxiv.org/pdf/2511.18346) [project](https://gaowenshuo.github.io/FlowPortalProject/) [code](https://github.com/gaowenshuo/FlowPortalRelease) ![GitHub Repo stars](https://img.shields.io/github/stars/gaowenshuo/FlowPortalRelease)  
+
+[2025.12] [ICLR2026] Light-X: Generative 4D Video Rendering with Camera and Illumination Control [paper](https://arxiv.org/pdf/2512.05115) [project](https://lightx-ai.github.io/) [code](https://github.com/TQTQliu/Light-X) ![GitHub Repo stars](https://img.shields.io/github/stars/TQTQliu/Light-X)  
+
+[2026.01] [CVEU @ CVPR2026] Hi-Light: A Path to high-fidelity, high-resolution video relighting with a Novel Evaluation Paradigm [paper](https://arxiv.org/pdf/2601.23167) [project](https://lxrswdd.github.io/Hi-Light.github.io/) [code](https://github.com/lxrswdd/Hi-Light) ![GitHub Repo stars](https://img.shields.io/github/stars/lxrswdd/Hi-Light)  
+
+[2026.02] Light4D: Training-Free Extreme Viewpoint 4D Video Relighting [paper](https://arxiv.org/pdf/2602.11769) [project](https://aigeeksgroup.github.io/Light4D/) [code](https://github.com/AIGeeksGroup/Light4D) ![GitHub Repo stars](https://img.shields.io/github/stars/AIGeeksGroup/Light4D)  
+
+[2026.03] CamLit: Unified Video Diffusion with Explicit Camera and Lighting Control [paper](https://arxiv.org/pdf/2603.14241) [project](https://musinghead.github.io/projects/CamLit/)  
+
+[2026.03] [ICLR2026] LightCtrl: Training-free Controllable Video Relighting [paper](https://arxiv.org/pdf/2603.27083) [code](https://github.com/GVCLab/LightCtrl) ![GitHub Repo stars](https://img.shields.io/github/stars/GVCLab/LightCtrl)  
+
+[2026.05] [SIGGRAPH2026] Relit-LiVE: Relight Video by Jointly Learning Environment Video [paper](https://arxiv.org/pdf/2605.06658) [project](https://zhuxing0.github.io/projects/Relit-LiVE/) [code](https://github.com/zhuxing0/Relit-LiVE) ![GitHub Repo stars](https://img.shields.io/github/stars/zhuxing0/Relit-LiVE)  
+
+[2026.05] [SIGGRAPH2026] BodyReLux: Temporally Consistent Full-Body Video Relighting [paper](https://arxiv.org/pdf/2605.21766) [project](https://eyeline-labs.github.io/bodyrelux/)  
+
+[2026.05] [CVPR2026] HarmoVid: Relightful Video Portrait Harmonization [paper](https://arxiv.org/pdf/2605.28811) [project](https://chedgekorea.github.io/HarmoVid/)  
+
+[2026.06] [SIGGRAPH2026] Pixel Cube: Diffusion-based Portrait Video Relighting Through Realistic Lighting Reproduction [paper](https://arxiv.org/pdf/2606.02919) [project](https://yufanzhang82.github.io/PixelCube/)  
+
+[2026.06] [ECCV2026] HorizonRelight: Relighting Long-horizon Videos Consistently via Diffusion Transformers [paper](https://arxiv.org/pdf/2606.29095) [project](https://research.nvidia.com/labs/sil/projects/horizonrelight/)  
+
+[2026.07] LightCrafter: PBR-Conditioned Video Diffusion Refinement for Controllable and Consistent Relighting [paper](https://arxiv.org/pdf/2607.08016) [project](https://zixinguo.me/lightcrafter/)  
+
+[2026.08] [TOG2026] LiveLight: Real-time Streaming Video Relighting with Interactive Control [paper](https://arxiv.org/pdf/2608.01771) [project](https://living-lighting.github.io/) [dataset](https://huggingface.co/datasets/wangjm1029/LiveLightDataset) [code](https://github.com/mayuelala/LiveLight) ![GitHub Repo stars](https://img.shields.io/github/stars/mayuelala/LiveLight)  
+
+[2026.10] [SIGGRAPH Asia 2026] JointLight: Human-Centric Video Relighting with Asynchronous RGB-Irradiance Joint Modeling [paper](https://arxiv.org/pdf/2610.29780) [project](https://sagileo.github.io/JointLight/) [code](https://github.com/IGLICT/JointLight) ![GitHub Repo stars](https://img.shields.io/github/stars/IGLICT/JointLight)  
+
+[2026.11] [NeurIPS2026] FlashRelight: Portrait Video Relighting with Dynamic Lighting [paper](https://arxiv.org/pdf/2611.06355) [code](https://github.com/vivoCameraResearch/FlashRelight) ![GitHub Repo stars](https://img.shields.io/github/stars/vivoCameraResearch/FlashRelight)  
+
+[2026.11] [SIGGRAPH Asia 2026] DynOLAT: OLAT Video Prediction for Controllable Dynamic Full-Body Relighting [paper](https://arxiv.org/pdf/2611.11210) [project](https://zju3dv.github.io/DynOLAT/index.html) [dataset](https://huggingface.co/datasets/STLAND/ZJU_OLAT)  
+
+[2026.11] FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning [paper](https://arxiv.org/pdf/2611.35735) [project](https://jasongzy.github.io/FiatLux/) [demo](https://fiatlux.jasongzy.com/studio/)  
+
+[2026.12] GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization [paper](https://arxiv.org/pdf/2612.03474)  
 
 ### 3D (Face/Avatar/Human)
 
@@ -249,10 +329,34 @@ Hope you can help with the following:
 
 [2025.07] [SIGGRAPH2025] GSHeadRelight: Fast Relightability for 3D Gaussian Head Synthesis [paper](https://orca.cardiff.ac.uk/id/eprint/178123/1/paper.pdf)  
 
-[ICCV2025] HumanOLAT: A Large-Scale Dataset for Full-Body Human Relighting and Novel-View Synthesis
+[2025.08] [ICCV2025] HumanOLAT: A Large-Scale Dataset for Full-Body Human Relighting and Novel-View Synthesis [paper](https://arxiv.org/pdf/2508.09137) [project](https://vcai.mpi-inf.mpg.de/projects/HumanOLAT/) [dataset](https://gvv-assets.mpi-inf.mpg.de/HumanOLAT/) [code](https://github.com/TMT22/HumanOLAT) ![GitHub Repo stars](https://img.shields.io/github/stars/TMT22/HumanOLAT)  
+
+[2025.12] [CVPR2026] Relightable Holoported Characters: Capturing and Relighting Dynamic Human Performance from Sparse Views [paper](https://arxiv.org/pdf/2512.00255) [project](https://vcai.mpi-inf.mpg.de/projects/RHC/) [dataset](https://gvv-assets.mpi-inf.mpg.de/rhc/)  
+
+[2025.12] [Eurographics2026] GTAvatar: Bridging Gaussian Splatting and Texture Mapping for Relightable and Editable Gaussian Avatars [paper](https://arxiv.org/pdf/2512.09162) [project](https://kelianb.github.io/GTAvatar/) [code](https://github.com/KelianB/GTAvatar) ![GitHub Repo stars](https://img.shields.io/github/stars/KelianB/GTAvatar)  
 
 [2025.12] [ACM MM2025] Relightable and Dynamic Gaussian Avatar Reconstruction from Monocular Video [paper](https://arxiv.org/pdf/2512.09335)  
 
+
+[2026.01] HeadLighter: Disentangling Illumination in Generative 3D Gaussian Heads via Lightstage Captures [paper](https://arxiv.org/pdf/2601.02103)  
+
+[2026.01] [CVPR2026] RelightAnyone: A Generalized Relightable 3D Gaussian Head Model [paper](https://arxiv.org/pdf/2601.03357) [project](https://studios.disneyresearch.com/2026/05/31/relightanyone-a-generalized-relightable-3d-gaussian-head-model/)  
+
+[2026.04] [ECCV2026] D-Rex: Diffusion Rendering for Relightable Expressive Avatars [paper](https://arxiv.org/pdf/2604.27871) [project](https://vcai.mpi-inf.mpg.de/projects/DRex/) [code](https://github.com/TMT22/DRexInference) ![GitHub Repo stars](https://img.shields.io/github/stars/TMT22/DRexInference)  
+
+[2026.05] [SIGGRAPH2026] EgoRelight: Egocentric Human Capture and Illumination Recovery for Relightable and Photoreal Avatar Rendering [paper](https://arxiv.org/pdf/2605.28401) [project](https://vcai.mpi-inf.mpg.de/projects/EgoRelight/) [dataset](https://gvv-assets.mpi-inf.mpg.de/EgoRelight/) [code](https://github.com/jcjackch/EgoRelight) ![GitHub Repo stars](https://img.shields.io/github/stars/jcjackch/EgoRelight)  
+
+[2026.06] [ECCV2026] Generative Relightable Avatars [paper](https://arxiv.org/pdf/2606.22718) [project](https://vcai.mpi-inf.mpg.de/projects/GRA/)  
+
+[2026.09] Relightable 3D Avatar Reconstruction with Semantic-Adaptive Motion-Illumination Responses [paper](https://arxiv.org/pdf/2609.24158)  
+
+[2026.09] ARS-Avatar: Animatable and Relightable Surfel Avatars with Learnable Ambient Occlusion [paper](https://arxiv.org/pdf/2609.27600)  
+
+[2026.09] [SIGGRAPH Asia 2026 Technical Communications] Heartian: Physiology-Aware Relightable Gaussian Head Avatar [paper](https://arxiv.org/pdf/2609.28539)  
+
+[2026.11] ZARA: Zero-shot Animatable and Relightable 3D Avatar reconstruction from a single image [paper](https://arxiv.org/pdf/2611.10562)  
+
+[2026.11] LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies [paper](https://arxiv.org/pdf/2611.34940) [project](https://sypj-98.github.io/luxavatar/)  
 
 ### 3D (Others)
 
@@ -342,15 +446,74 @@ Hope you can help with the following:
 
 [2025.07] RTR-GS: 3D Gaussian Splatting for Inverse Rendering with Radiance Transfer and Reflection [paper](https://arxiv.org/pdf/2507.07733) 
 
-[ICCV2025] LightSwitch: Multi-view Relighting with Material-guided Diffusion  
+[2025.07] [ICCV2025] GaRe: Relightable 3D Gaussian Splatting for Outdoor Scenes from Unconstrained Photo Collections [paper](https://arxiv.org/pdf/2507.20512) [project](https://baihyyut.github.io/GaRe/)  
 
-[ICCV2025] SU-RGS: Relightable 3D Gaussian Splatting from Sparse Views under Unconstrained Illuminations  
+[2025.08] [ICCV2025] LightSwitch: Multi-view Relighting with Material-guided Diffusion [paper](https://arxiv.org/pdf/2508.06494) [project](https://yehonathanlitman.github.io/light_switch/) [code](https://github.com/yehonathanlitman/LightSwitch) ![GitHub Repo stars](https://img.shields.io/github/stars/yehonathanlitman/LightSwitch)  
 
-[ICCV2025] GaRe: Relightable 3D Gaussian Splatting for Outdoor Scenes from Unconstrained Photo Collections  
+[2025.09] [TVCG2026] ROSGS: Relightable Outdoor Scenes With Gaussian Splatting [paper](https://arxiv.org/pdf/2509.11275)  
 
-[ICCV2025] Gaussian Splatting with Discretized SDF for Relightable Assets  
+[2025.09] [SIGGRAPH Asia 2025] Differentiable Light Transport with Gaussian Surfels via Adapted Radiosity for Efficient Relighting and Geometry Reconstruction [paper](https://arxiv.org/pdf/2509.18497) [project](https://raymondjiangkw.github.io/radiositygs.github.io/) [code](https://github.com/RaymondJiangkw/RadiosityGS) ![GitHub Repo stars](https://img.shields.io/github/stars/RaymondJiangkw/RadiosityGS)  
+
+[2025.10] [ICCV2025] SU-RGS: Relightable 3D Gaussian Splatting from Sparse Views under Unconstrained Illuminations [paper](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_SU-RGS_Relightable_3D_Gaussian_Splatting_from_Sparse_Views_under_Unconstrained_ICCV_2025_paper.pdf)  
+
+[2025.10] [ICCV2025] Gaussian Splatting with Discretized SDF for Relightable Assets [paper](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhu_Gaussian_Splatting_with_Discretized_SDF_for_Relightable_Assets_ICCV_2025_paper.pdf) [project](https://nk-cs-zzl.github.io/projects/dsdf/) [code](https://github.com/NK-CS-ZZL/DiscretizedSDF) ![GitHub Repo stars](https://img.shields.io/github/stars/NK-CS-ZZL/DiscretizedSDF)  
 
 [2025.10] [NeurIPS2025] ROGR: Relightable 3D Objects using Generative Relighting [paper](https://arxiv.org/pdf/2510.03163) [project](https://tangjiapeng.github.io/ROGR/)   
+
+[2025.10] [WACV2026] Spec-Gloss Surfels and Normal-Diffuse Priors for Relightable Glossy Objects [paper](https://arxiv.org/pdf/2510.02069) [project](https://gkouros.github.io/projects/SpecGloss-GS/) [code](https://github.com/gkouros/SpecGloss-GS) ![GitHub Repo stars](https://img.shields.io/github/stars/gkouros/SpecGloss-GS)  
+
+[2025.11] Training-Free Multi-View Extension of IC-Light for Textual Position-Aware Scene Relighting [paper](https://arxiv.org/pdf/2511.13684)  
+
+[2026.01] [SIGGRAPH2026] GR3EN: Generative Relighting for 3D Environments [paper](https://arxiv.org/pdf/2601.16272) [project](https://gr3en-relight.github.io/) [demo](https://huggingface.co/spaces/xyxingx/GR3EN) [code](https://github.com/xyxingx/gr3en) ![GitHub Repo stars](https://img.shields.io/github/stars/xyxingx/gr3en)  
+
+[2026.01] [NeurIPS2026] SyncLight: Single-Edit Multi-View Relighting [paper](https://arxiv.org/pdf/2601.16981) [project](https://color.cvc.uab.cat/synclight/) [dataset](https://color.cvc.uab.cat/synclight/dataset/) [code](https://github.com/CVC-Color/synclight) ![GitHub Repo stars](https://img.shields.io/github/stars/CVC-Color/synclight)  
+
+[2026.03] [VISAPP2026] R3GW: Relightable 3D Gaussians for Outdoor Scenes in the Wild [paper](https://arxiv.org/pdf/2603.02801) [project](https://fraunhoferhhi.github.io/R3GW/) [code](https://github.com/fraunhoferhhi/R3GW) ![GitHub Repo stars](https://img.shields.io/github/stars/fraunhoferhhi/R3GW)  
+
+[2026.03] [ICLR2026] ReLi3D: Relightable Multi-view 3D Reconstruction with Disentangled Illumination [paper](https://arxiv.org/pdf/2603.19753) [project](https://reli3d.jdihlmann.com/) [code](https://github.com/Stability-AI/ReLi3D) ![GitHub Repo stars](https://img.shields.io/github/stars/Stability-AI/ReLi3D)  
+
+[2026.04] [CVPR2026] LumiMotion: Improving Gaussian Relighting with Scene Dynamics [paper](https://arxiv.org/pdf/2604.10994) [project](https://joaxkal.github.io/LumiMotion/) [code](https://github.com/joaxkal/LumiMotion) ![GitHub Repo stars](https://img.shields.io/github/stars/joaxkal/LumiMotion)  
+
+[2026.04] [ICLR2026] SSD-GS: Scattering and Shadow Decomposition for Relightable 3D Gaussian Splatting [paper](https://arxiv.org/pdf/2604.13333) [code](https://github.com/irisfreesiri/SSD-GS) ![GitHub Repo stars](https://img.shields.io/github/stars/irisfreesiri/SSD-GS)  
+
+[2026.05] [SIGGRAPH Asia 2026] Relightable Gaussian Splatting for Virtual Production Using Image-Based Illumination [paper](https://arxiv.org/pdf/2605.09024) [project](https://azzarelli.github.io/relightingpage/index.html)  
+
+[2026.05] SRUG: Shadow-Guided Relightable Urban Scene with Generation Model [paper](https://arxiv.org/pdf/2605.24700)  
+
+[2026.06] [CVPR2026] GHPT: Real-Time Relightable Gaussian Splatting using Hybrid Path Tracing [paper](https://nwu-vislab.github.io/GHPT/static/pdfs/GHPT_paper.pdf) [project](https://nwu-vislab.github.io/GHPT/)  
+
+[2026.06] [ECCV2026] DR-GS: Physically-Based Deformable and Relightable 2D Gaussians [paper](https://arxiv.org/pdf/2606.29379) [project](https://jiaxinlia.github.io/DR-GS/)  
+
+[2026.07] [ECCV2026] Decoupled Illumination Priors for Spatially Controllable Multi-View Indoor Scene Relighting [paper](https://arxiv.org/pdf/2607.08879) [project](https://cjeen.github.io/lumepalette) [code](https://github.com/cjeen/lumepalette) ![GitHub Repo stars](https://img.shields.io/github/stars/cjeen/lumepalette)  
+
+[2026.08] [ECCV2026] LumiTokens: 3D Relighting via Token-Space Lighting Transformation [paper](https://arxiv.org/pdf/2608.18215) [project](https://neu-vi.github.io/LumiTokens/) [code](https://github.com/neu-vi/LumiTokens) ![GitHub Repo stars](https://img.shields.io/github/stars/neu-vi/LumiTokens)  
+
+[2026.08] Luce: Relightable Gaussians for 3D Asset Generation [paper](https://arxiv.org/pdf/2608.23943) [project](https://machinelearning.apple.com/research/relightable-gaussians-3d-generation)  
+
+[2026.08] LightFuse: Relightable Interactive Gaussian Scene Reconstruction via Multi-Scan Fusion and 2D Gaussian Ray Tracing [paper](https://arxiv.org/pdf/2608.29269) [project](https://zhn202.github.io/LightFuse/)  
+
+[2026.09] LightBridge: Feed-Forward Generative Relighting for 3D Gaussian Splatting [paper](https://arxiv.org/pdf/2609.02543)  
+
+[2026.09] [SIGGRAPH Asia 2026] RelightFormer: Feed-forward Generative Transformer for Multiview Object Relighting [paper](https://arxiv.org/pdf/2609.07414) [code](https://github.com/vLAR-group/RelightFormer) ![GitHub Repo stars](https://img.shields.io/github/stars/vLAR-group/RelightFormer)  
+
+[2026.10] RxGS: Relightable Gaussian Stylization via BRDF Decomposition [paper](https://arxiv.org/pdf/2610.25681)  
+
+[2026.11] VideoRNG: Relightable Neural Gaussians from Generative Video Models [paper](https://arxiv.org/pdf/2611.25338) [project](https://research.nvidia.com/labs/rtr/project/videorng/)  
+
+[2026.11] Multi-View Relighting with Mergeable Radiance Fields [paper](https://arxiv.org/pdf/2611.25523)  
+
+[2026.11] NNS-GS: Non-Local Neural Scattering for Relightable Gaussian Splatting [paper](https://arxiv.org/pdf/2611.30351)  
+
+[2026.11] LiveRelight: Sub-Second Global Illumination Editing for Gaussian Interiors [paper](https://arxiv.org/pdf/2611.34226) [project](https://liverelight.github.io/)  
+
+[2026.12] Reason2Relight: Relighting Gaussian Scenes with VLM Priors [paper](https://arxiv.org/pdf/2612.02417) [project](https://jonathsch.github.io/reason2relight/)  
+
+[2026.12] [AIGENS @ CVPR2026] Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission [paper](https://arxiv.org/pdf/2612.27441)  
+
+[2026.12] 3DIS: Real-Time Hybrid Relighting via 3D Importance Sampling from 3DGS Scenes [paper](https://arxiv.org/pdf/2612.34372)  
+
+[2026.12] [AAAI2027] S³C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes [paper](https://arxiv.org/pdf/2612.39461)  
+
 
 ### Security
 
@@ -371,9 +534,17 @@ Hope you can help with the following:
 
 [2025.06] MADrive: Memory-Augmented Driving Scene Modeling [paper](https://arxiv.org/pdf/2506.21520) [project](https://yandex-research.github.io/madrive/)  
 
+[2026.09] HELIOS: From midnight to noon, continuous outdoor urban scene relighting [paper](https://arxiv.org/pdf/2609.00901) [project](https://hala-djeghim.github.io/HELIOS/)  
+
 ## Datasets
 
 [3DV2024] Objects With Lighting: A Real-World Dataset for Evaluating Reconstruction and Rendering for Object Relighting [paper](https://arxiv.org/pdf/2401.09126)
+
+[2026.02] [ICCV2025] LightCity: An Urban Dataset for Outdoor Inverse Rendering and Reconstruction under Multi-illumination Conditions [paper](https://arxiv.org/pdf/2602.01118) [project](https://23wjj.github.io/LightCity/) [dataset](https://huggingface.co/datasets/whalejj/LightCity) [code](https://github.com/23wjj/LightCity) ![GitHub Repo stars](https://img.shields.io/github/stars/23wjj/LightCity)  
+
+[2026.05] WildRelight: A Real-World Benchmark and Physics-Guided Adaptation for Single-Image Relighting [paper](https://arxiv.org/pdf/2605.11696) [project](https://lez-s.github.io/wildrelight_proj/) [dataset](https://huggingface.co/datasets/Lez/wildrelight)  
+
+[2026.06] [NeurIPS2026] Do Image Editing Models Understand Lighting? [paper](https://arxiv.org/pdf/2606.26738) [project](https://tim-kuechler.github.io/3DLP/) [dataset](https://huggingface.co/datasets/timkuechler/3DLP) [code](https://github.com/tim-kuechler/3DLP) ![GitHub Repo stars](https://img.shields.io/github/stars/tim-kuechler/3DLP)  
 
 ### VIDIT Dataset
 <!--训练：300个游戏引擎场景每个场景40种光照(5种色温、8种方向)   
@@ -435,11 +606,13 @@ Please refer to [Awesome-Illumination-Estimation](https://github.com/waldenlakes
 
 [CVPR2024] Towards a Perceptual Evaluation Framework for Lighting Estimation [paper](https://arxiv.org/pdf/2312.04334) [project](https://lvsn.github.io/PerceptionMetric/)    
 
-[SIGGRAPH2025] Spatiotemporally Consistent Indoor Lighting Estimation with Diffusion Priors    
+[2025.08] [SIGGRAPH2025] Spatiotemporally Consistent Indoor Lighting Estimation with Diffusion Priors [paper](https://arxiv.org/pdf/2508.08384) [project](https://oriontmt.github.io/Sig25-4DLighting/) [code](https://github.com/ORionTMT/Sig25_4DLighting) ![GitHub Repo stars](https://img.shields.io/github/stars/ORionTMT/Sig25_4DLighting)  
 
 [TVCG2025] IllumiDiff: Indoor Illumination Estimation from a Single Image with Diffusion Model [paper](https://graphvision.whu.edu.cn/paper/2025/ShenShiYuan_TVCG_2025.pdf) [code](https://github.com/nauyihsnehs/IllumiDiff) ![GitHub Repo stars](https://img.shields.io/github/stars/nauyihsnehs/IllumiDiff) 
 
 DiffusionLight-Turbo: Accelerated Light Probes for Free via Single-Pass Chrome Ball Inpainting [paper](https://arxiv.org/pdf/2507.01305) [code](https://github.com/DiffusionLight/DiffusionLight-Turbo) [project](https://diffusionlight.github.io/turbo/) ![GitHub Repo stars](https://img.shields.io/github/stars/DiffusionLight/DiffusionLight-Turbo)   
+
+[2025.12] [CVPR2026] UniLight: A Unified Representation for Lighting [paper](https://arxiv.org/pdf/2512.04267) [project](https://lvsn.github.io/UniLight/) [code](https://github.com/lvsn/UniLight) ![GitHub Repo stars](https://img.shields.io/github/stars/lvsn/UniLight)  
 
 <!-- 
 ## Star history ✨ 
